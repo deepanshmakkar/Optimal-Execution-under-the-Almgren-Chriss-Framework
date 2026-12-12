@@ -41,4 +41,4 @@ R. Almgren and N. Chriss, "Optimal execution of portfolio transactions," Journal
 
 ## Citation
 
-Deepansh Makkar. Deterministic and Stochastic Optimal Execution in the Almgren-Chriss Model. Preprint, 2025. https://github.com/deepanshmakkar/Optimal-Execution-under-the-Almgren-Chriss-Framework
+Deepansh Makkar. Deterministic and Stochastic Optimal Execution in the Almgren-Chriss Model. Preprint, 2025. https://doi.org/10.5281/zenodo.25122577
