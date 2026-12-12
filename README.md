@@ -1,6 +1,6 @@
 # Optimal Execution under the Almgren–Chriss Framework
 
-This repository contains an implementation and analysis of the Almgren–Chriss optimal execution model in both deterministic and stochastic settings. The work treats optimal execution as a sequence of linear–quadratic control problems and focuses on derivation, structure, and numerical validation rather than heuristic trading rules.
+This repository contains an implementation and analysis of the Almgren-Chriss optimal execution model in both deterministic and stochastic settings. The work treats optimal execution as a sequence of linear–quadratic control problems and focuses on derivation, structure, and numerical validation rather than heuristic trading rules.
 
 ---
 
